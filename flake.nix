@@ -36,7 +36,7 @@
       systems = import inputs.systems;
       imports = [
         inputs.mangonix.flakeModules.ci
-        inputs.systems.flakeModule
+        inputs.systems.flakeModule or { }
         inputs.treefmt-nix.flakeModule
       ];
 
